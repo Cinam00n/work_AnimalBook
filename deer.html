@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>고라니 | 교원대 동물 도감</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="book open-book">
+            <header>
+                <div class="bookmark">
+                    <button id="hamburger" type="button">목차</button>
+                    <nav>
+                        <ul class="menu">
+                            <li><a href="index.html">표지</a></li>
+                            <li><a href="contents.html">목차</a></li>
+                            <li><a href="cat.html">고양이</a></li>
+                            <li><a href="deer.html">고라니</a></li>
+                            <li><a href="stork.html">황새</a></li>
+                            <li><a href="squirrel.html">청설모</a></li>
+                        </ul>
+                    </nav>
+                    <img class="ribbon-end" src="images/ribbon-end.png" alt="">
+                </div>
+                <h1>교원대 동물 도감</h1>
+            </header>   
+            
+            <main>
+                <div class="spread">
+                    <section class="page left-page">
+                        <p class="number">관찰 도감 / 02</p>
+                        <h2>
+                            고라니
+                            <!-- 고라니 이스터에그 버튼 -->
+                            <button id="deerIcon">🦌</button>
+                        </h2>
+                        <p class="latin">Hydropotes inermis</p>
+                        <img id="bigPhoto" src="images/deer1.jpg" alt="고라니 대표 사진">
+                        <div class="photos">
+                            <img class="thumb" src="images/deer1.jpg" alt="고라니 사진 1">
+                            <img class="thumb" src="images/deer2.jpg" alt="고라니 사진 2">
+                            <img class="thumb" src="images/deer3.jpg" alt="고라니 사진 3">
+                        </div>
+
+                    </section>
+                    <article class="page right-page description">
+                        <p class="eyebrow">SPECIES DESCRIPTION</p>
+                        <h3>동물 소개</h3>
+                        <p>고라니는 사슴과에 속하는 포유류로, 뿔이 없으며 수컷은 긴 송곳니를 지닌다. 
+                            주로 숲 가장자리와 수풀에 서식하며, 풀과 나뭇잎을 먹는다. 
+                            개가 짖는 듯한 독특한 울음소리가 특징이다.</p>
+                        <h3>
+                            관찰자 기록
+                            <!-- 동물 실루엣 -->
+                            <img id="shadowAnimal" src="images/shadow-deer.png" alt="동물 실루엣">
+                            <!-- 문구 -->
+                            <span id="animalMessage"></span>
+                            <span id="examMessage"></span>
+                            <!-- 횟수가 2 이상이면 나타나는 고양이 버튼 -->
+                            <button id="catIcon">🐾</button>                            
+                        </h3>
+                        <p>
+                            교원대에는 고라니와 관련된 재밌는 이야기가 있다. <br>
+                            고라니를 마주쳤을 때 '임고라니!'를 외치면 임용고시에 초수 합격할 수 있다. 
+                            그러나 고라니를 여러 번 만나면 만난 횟수만큼 임용고시를 다시 치르게 된다고 한다. 
+                            하지만 너무 걱정하지는 말자. 
+                            고양이를 만났을 때 '임고양이!'를 외치면 그 횟수를 차감할 수 있다.</p>
+                    </article>
+                </div>
+                <div class="turn">
+                    <a href="cat.html">← 이전</a>
+                    <a href="contents.html">목차</a>
+                    <a href="stork.html">다음 →</a>
+                </div>
+            </main>
+            <footer>
+                교원대 동물 도감 · CAMPUS WILDLIFE 2026<br>
+                <a href="https://github.com/Cinam00n/work_AnimalBook" target="_blank">
+                https://github.com/Cinam00n/work_AnimalBook
+                </a>
+            </footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
